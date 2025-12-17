@@ -1,0 +1,334 @@
+[2025-11-16 21:03:53] Allowed -----> 10.0.0.1 on port 80 using TCP
+[2025-11-16 21:03:53] Allowed -----> 10.0.0.1 on port 80 using TCP
+[2025-11-16 21:03:53] Allowed -----> 10.0.0.2 on port 22 using TCP
+[2025-11-16 21:03:53] Allowed -----> 10.0.0.2 on port 22 using TCP
+[2025-11-16 21:03:53] Allowed -----> 10.0.0.3 on port 80 using TCP
+[2025-11-16 21:03:53] Allowed -----> 10.0.0.3 on port 80 using TCP
+[2025-11-16 21:03:53] Allowed -----> 10.0.0.8 on port 80 using TCP
+[2025-11-16 21:03:53] Allowed -----> 10.0.0.8 on port 80 using TCP
+[2025-11-16 21:03:53] Allowed -----> 10.0.0.9 on port 80 using TCP
+[2025-11-16 21:03:53] Allowed -----> 10.0.0.9 on port 80 using TCP
+[2025-11-16 21:03:53] Allowed -----> 10.0.0.10 on port 8080 using TCP
+[2025-11-16 21:03:53] Blocked (auto-blacklist) -----> 192.168.1.13 on port 0 using ANY
+[2025-11-16 21:03:53] Blocked -----> 10.0.0.10 on port 8080 using TCP
+[2025-11-16 21:03:53] Allowed -----> 10.0.0.11 on port 443 using TCP
+[2025-11-16 21:03:53] Allowed -----> 10.0.0.11 on port 443 using TCP
+[2025-11-16 21:03:53] Allowed -----> 10.0.0.10 on port 53 using UDP
+[2025-11-16 21:03:53] Allowed -----> 10.0.0.10 on port 53 using UDP
+[2025-11-16 21:03:53] Blocked -----> 10.0.0.13 on port 80 using TCP
+[2025-11-16 21:03:53] Allowed -----> 10.0.0.5 on port 8080 using TCP
+[2025-11-16 21:03:53] Blocked (auto-blacklist) -----> 192.168.1.15 on port 0 using ANY
+[2025-11-16 21:03:53] Blocked -----> 10.0.0.5 on port 8080 using TCP
+[2025-11-16 21:23:40] Allowed -----> 10.0.0.1 on port 80 using TCP
+[2025-11-16 21:23:40] Allowed -----> 10.0.0.1 on port 80 using TCP
+[2025-11-16 21:23:40] Allowed -----> 10.0.0.2 on port 22 using TCP
+[2025-11-16 21:23:40] Allowed -----> 10.0.0.2 on port 22 using TCP
+[2025-11-16 21:23:41] Allowed -----> 10.0.0.3 on port 80 using TCP
+[2025-11-16 21:23:41] Allowed -----> 10.0.0.3 on port 80 using TCP
+[2025-11-16 21:23:41] Blocked -----> 10.0.0.8 on port 80 using TCP
+[2025-11-16 21:23:41] Blocked -----> 10.0.0.9 on port 80 using TCP
+[2025-11-16 21:23:41] Blocked -----> 10.0.0.10 on port 8080 using TCP
+[2025-11-16 21:23:41] Allowed -----> 10.0.0.11 on port 443 using TCP
+[2025-11-16 21:23:41] Allowed -----> 10.0.0.11 on port 443 using TCP
+[2025-11-16 21:23:41] Allowed -----> 10.0.0.10 on port 53 using UDP
+[2025-11-16 21:23:41] Allowed -----> 10.0.0.10 on port 53 using UDP
+[2025-11-16 21:23:41] Blocked -----> 10.0.0.13 on port 80 using TCP
+[2025-11-16 21:23:41] Blocked -----> 10.0.0.5 on port 8080 using TCP
+[2025-11-16 21:30:21] Allowed -----> 10.0.0.1 on port 80 using TCP
+[2025-11-16 21:30:21] Allowed -----> 10.0.0.1 on port 80 using TCP
+[2025-11-16 21:30:21] Allowed -----> 10.0.0.2 on port 22 using TCP
+[2025-11-16 21:30:21] Allowed -----> 10.0.0.2 on port 22 using TCP
+[2025-11-16 21:30:21] Allowed -----> 10.0.0.3 on port 80 using TCP
+[2025-11-16 21:30:21] Allowed -----> 10.0.0.3 on port 80 using TCP
+[2025-11-16 21:30:21] [31mBlocked[0m -----> 10.0.0.8 on port 80 using TCP
+[2025-11-16 21:30:21] [31mBlocked[0m -----> 10.0.0.8 on port 80 using TCP
+[2025-11-16 21:30:21] [31mBlocked[0m -----> 10.0.0.9 on port 80 using TCP
+[2025-11-16 21:30:21] [31mBlocked[0m -----> 10.0.0.9 on port 80 using TCP
+[2025-11-16 21:30:21] [31mBlocked[0m -----> 10.0.0.10 on port 8080 using TCP
+[2025-11-16 21:30:21] [31mBlocked[0m -----> 10.0.0.10 on port 8080 using TCP
+[2025-11-16 21:30:21] Allowed -----> 10.0.0.11 on port 443 using TCP
+[2025-11-16 21:30:21] Allowed -----> 10.0.0.11 on port 443 using TCP
+[2025-11-16 21:30:21] Allowed -----> 10.0.0.10 on port 53 using UDP
+[2025-11-16 21:30:21] Allowed -----> 10.0.0.10 on port 53 using UDP
+[2025-11-16 21:30:21] [31mBlocked[0m -----> 10.0.0.13 on port 80 using TCP
+[2025-11-16 21:30:21] [31mBlocked[0m -----> 10.0.0.13 on port 80 using TCP
+[2025-11-16 21:30:21] [31mBlocked[0m -----> 10.0.0.5 on port 8080 using TCP
+[2025-11-16 21:30:21] [31mBlocked[0m -----> 10.0.0.5 on port 8080 using TCP
+[2025-11-16 21:31:39] Allowed -----> 172.31.46.198 on port 44987 using TCP
+[2025-11-16 21:31:39] Allowed -----> 175.201.50.18 on port 61718 using HTTP
+[2025-11-16 21:31:39] Allowed -----> 172.17.77.92 on port 47579 using UDP
+[2025-11-17 11:03:19] Allowed -----> 10.0.0.1 on port 80 using TCP
+[2025-11-17 11:03:19] Allowed -----> 10.0.0.1 on port 80 using TCP
+[2025-11-17 11:03:19] Allowed -----> 10.0.0.2 on port 22 using TCP
+[2025-11-17 11:03:19] Allowed -----> 10.0.0.2 on port 22 using TCP
+[2025-11-17 11:03:19] Allowed -----> 10.0.0.3 on port 80 using TCP
+[2025-11-17 11:03:19] Allowed -----> 10.0.0.3 on port 80 using TCP
+[2025-11-17 11:03:19] [31mBlocked[0m -----> 10.0.0.8 on port 80 using TCP
+[2025-11-17 11:03:19] [31mBlocked[0m -----> 10.0.0.8 on port 80 using TCP
+[2025-11-17 11:03:19] [31mBlocked[0m -----> 10.0.0.9 on port 80 using TCP
+[2025-11-17 11:03:19] [31mBlocked[0m -----> 10.0.0.9 on port 80 using TCP
+[2025-11-17 11:03:19] [31mBlocked[0m -----> 10.0.0.10 on port 8080 using TCP
+[2025-11-17 11:03:19] [31mBlocked[0m -----> 10.0.0.10 on port 8080 using TCP
+[2025-11-17 11:03:19] Allowed -----> 10.0.0.11 on port 443 using TCP
+[2025-11-17 11:03:19] Allowed -----> 10.0.0.11 on port 443 using TCP
+[2025-11-17 11:03:19] Allowed -----> 10.0.0.10 on port 53 using UDP
+[2025-11-17 11:03:19] Allowed -----> 10.0.0.10 on port 53 using UDP
+[2025-11-17 11:03:19] [31mBlocked[0m -----> 10.0.0.13 on port 80 using TCP
+[2025-11-17 11:03:19] [31mBlocked[0m -----> 10.0.0.13 on port 80 using TCP
+[2025-11-17 11:03:19] [31mBlocked[0m -----> 10.0.0.5 on port 8080 using TCP
+[2025-11-17 11:03:19] [31mBlocked[0m -----> 10.0.0.5 on port 8080 using TCP
+[2025-11-17 11:03:57] Allowed -----> 217.216.157.13 on port 20637 using TCP
+[2025-11-17 11:03:58] Allowed -----> 10.85.11.101 on port 20725 using TCP
+[2025-11-17 11:03:58] Allowed -----> 150.118.65.2 on port 46880 using UDP
+[2025-11-17 11:03:58] Blocked (auto-blacklist) -----> 4.146.234.40 on port 0 using ANY
+[2025-11-17 11:03:58] Allowed -----> 10.2.134.221 on port 51911 using UDP
+[2025-11-17 11:03:58] Allowed -----> 115.241.104.164 on port 13181 using UDP
+[2025-11-17 11:03:58] Allowed -----> 172.31.61.153 on port 21272 using UDP
+[2025-11-17 11:03:58] Allowed -----> 10.108.20.251 on port 60421 using TCP
+[2025-11-17 11:03:58] Allowed -----> 10.190.106.170 on port 1397 using UDP
+[2025-11-17 11:03:59] Allowed -----> 10.206.108.115 on port 17749 using UDP
+[2025-11-17 11:03:59] Allowed -----> 10.189.10.130 on port 37276 using UDP
+[2025-11-17 11:03:59] Allowed -----> 172.29.241.235 on port 48565 using TCP
+[2025-11-17 11:03:59] Allowed -----> 51.16.139.33 on port 11292 using TCP
+[2025-11-17 11:03:59] Allowed -----> 172.22.37.183 on port 45868 using ICMP
+[2025-11-17 11:03:59] Allowed -----> 10.56.105.130 on port 18682 using TCP
+[2025-11-17 11:03:59] Allowed -----> 192.168.166.242 on port 18328 using TCP
+[2025-11-17 11:04:00] Allowed -----> 10.228.28.242 on port 34511 using TCP
+[2025-11-17 11:04:00] Allowed -----> 172.31.113.116 on port 36726 using UDP
+[2025-11-17 11:04:00] Allowed -----> 10.240.118.161 on port 57304 using HTTP
+[2025-11-17 11:04:00] Blocked (auto-blacklist) -----> 103.153.216.113 on port 0 using ANY
+[2025-11-17 11:04:00] Allowed -----> 192.168.205.162 on port 15302 using UDP
+[2025-11-17 11:04:00] Blocked (auto-blacklist) -----> 192.168.166.70 on port 0 using ANY
+[2025-11-17 11:04:00] Allowed -----> 117.188.73.137 on port 29404 using HTTP
+[2025-11-17 11:04:00] Allowed -----> 32.100.212.98 on port 50318 using ICMP
+[2025-11-17 11:04:01] Allowed -----> 102.104.215.94 on port 63547 using UDP
+[2025-11-17 11:04:01] Allowed -----> 115.222.215.128 on port 36682 using UDP
+[2025-11-17 11:04:01] Blocked (auto-blacklist) -----> 192.168.91.68 on port 0 using ANY
+[2025-11-17 11:04:01] Allowed -----> 10.34.201.0 on port 1439 using TCP
+[2025-11-17 11:04:01] Allowed -----> 192.168.114.66 on port 3695 using HTTP
+[2025-11-17 11:04:01] Blocked (auto-blacklist) -----> 192.168.123.133 on port 0 using ANY
+[2025-11-17 11:04:01] Allowed -----> 10.18.25.149 on port 45980 using HTTP
+[2025-11-17 11:04:01] Blocked (auto-blacklist) -----> 135.202.39.87 on port 0 using ANY
+[2025-11-17 11:04:01] Allowed -----> 172.19.247.76 on port 34721 using UDP
+[2025-11-17 11:04:01] Allowed -----> 172.19.196.5 on port 54983 using TCP
+[2025-11-17 11:04:01] Blocked (auto-blacklist) -----> 146.76.74.163 on port 0 using ANY
+[2025-11-17 11:04:01] Allowed -----> 172.27.15.104 on port 58497 using TCP
+[2025-11-17 11:04:02] Allowed -----> 192.168.68.183 on port 27215 using TCP
+[2025-11-17 11:04:02] Blocked (auto-blacklist) -----> 10.58.100.77 on port 0 using ANY
+[2025-11-17 11:04:02] Allowed -----> 172.21.24.233 on port 8003 using TCP
+[2025-11-17 11:04:02] Allowed -----> 10.240.50.36 on port 12207 using TCP
+[2025-11-17 11:04:02] Blocked (auto-blacklist) -----> 191.74.109.81 on port 0 using ANY
+[2025-11-17 11:04:02] Allowed -----> 10.214.56.61 on port 38565 using UDP
+[2025-11-17 11:04:02] Allowed -----> 172.29.50.210 on port 5466 using TCP
+[2025-11-17 11:04:02] Blocked (auto-blacklist) -----> 172.219.146.15 on port 0 using ANY
+[2025-11-17 11:04:02] Allowed -----> 10.30.89.42 on port 36529 using TCP
+[2025-11-17 11:04:02] Allowed -----> 192.168.190.94 on port 17180 using UDP
+[2025-11-17 11:04:03] Allowed -----> 10.144.206.212 on port 23692 using UDP
+[2025-11-17 11:04:03] Allowed -----> 10.25.8.76 on port 47032 using UDP
+[2025-11-17 11:04:03] Allowed -----> 192.168.26.188 on port 39650 using UDP
+[2025-11-17 11:04:03] Blocked (auto-blacklist) -----> 172.21.27.157 on port 0 using ANY
+[2025-11-17 11:04:03] Allowed -----> 99.16.177.51 on port 6016 using TCP
+[2025-11-17 11:04:03] Allowed -----> 192.168.184.249 on port 57959 using UDP
+[2025-11-17 11:04:03] Blocked (auto-blacklist) -----> 11.89.50.214 on port 0 using ANY
+[2025-11-17 11:04:03] Allowed -----> 21.144.78.223 on port 32336 using UDP
+[2025-11-17 11:04:03] Allowed -----> 10.5.196.149 on port 34747 using TCP
+[2025-11-17 11:04:03] Allowed -----> 10.43.170.247 on port 56025 using UDP
+[2025-11-17 11:04:04] Allowed -----> 172.18.51.192 on port 14611 using TCP
+[2025-11-17 11:04:04] Allowed -----> 192.168.168.155 on port 38013 using HTTP
+[2025-11-17 11:04:04] Allowed -----> 1.106.69.105 on port 57567 using HTTP
+[2025-11-17 11:04:04] Blocked (auto-blacklist) -----> 10.174.139.243 on port 0 using ANY
+[2025-11-17 11:04:04] Allowed -----> 79.164.78.83 on port 57640 using TCP
+[2025-11-17 11:04:04] Allowed -----> 192.168.215.100 on port 2053 using UDP
+[2025-11-17 11:04:04] Allowed -----> 172.26.172.65 on port 17627 using TCP
+[2025-11-17 11:04:04] Blocked (auto-blacklist) -----> 10.26.151.2 on port 0 using ANY
+[2025-11-17 11:04:04] Allowed -----> 192.168.192.120 on port 6901 using TCP
+[2025-11-17 11:04:04] Allowed -----> 192.168.225.201 on port 45405 using TCP
+[2025-11-17 11:04:04] Blocked (auto-blacklist) -----> 172.19.218.138 on port 0 using ANY
+[2025-11-17 11:04:05] Allowed -----> 162.77.49.202 on port 62463 using HTTP
+[2025-11-17 11:04:05] Allowed -----> 172.22.168.45 on port 39340 using TCP
+[2025-11-17 11:04:05] Allowed -----> 172.27.141.20 on port 19832 using HTTP
+[2025-11-17 11:04:05] Allowed -----> 192.168.26.83 on port 2389 using ICMP
+[2025-11-17 11:04:05] Blocked (auto-blacklist) -----> 192.168.73.104 on port 0 using ANY
+[2025-11-17 11:04:05] Allowed -----> 10.51.154.110 on port 24773 using TCP
+[2025-11-17 11:04:05] Allowed -----> 192.168.67.96 on port 6567 using UDP
+[2025-11-17 11:04:05] Blocked (auto-blacklist) -----> 192.168.116.75 on port 0 using ANY
+[2025-11-17 11:04:05] Allowed -----> 172.30.87.185 on port 64827 using UDP
+[2025-11-17 11:04:05] Allowed -----> 124.98.11.224 on port 65162 using UDP
+[2025-11-17 11:04:06] Allowed -----> 192.168.40.100 on port 33648 using TCP
+[2025-11-17 11:04:06] Allowed -----> 57.0.185.18 on port 33288 using HTTP
+[2025-11-17 11:04:06] Allowed -----> 172.27.103.164 on port 38770 using HTTP
+[2025-11-17 11:04:06] Allowed -----> 172.24.241.66 on port 50869 using TCP
+[2025-11-17 11:04:06] Allowed -----> 192.168.55.37 on port 6035 using TCP
+[2025-11-17 11:04:06] Allowed -----> 192.168.77.27 on port 1443 using TCP
+[2025-11-17 11:04:06] Allowed -----> 172.16.245.237 on port 52335 using TCP
+[2025-11-17 11:04:06] Blocked (auto-blacklist) -----> 10.219.32.112 on port 0 using ANY
+[2025-11-17 11:04:07] Allowed -----> 10.11.75.19 on port 19559 using TCP
+[2025-11-17 11:04:07] Allowed -----> 172.17.171.73 on port 32702 using TCP
+[2025-11-17 11:04:07] Allowed -----> 29.94.11.165 on port 50137 using TCP
+[2025-11-17 11:04:07] Allowed -----> 99.34.129.81 on port 33981 using UDP
+[2025-11-17 11:04:07] Allowed -----> 38.229.167.117 on port 7410 using UDP
+[2025-11-17 11:04:07] Blocked (auto-blacklist) -----> 192.168.184.197 on port 0 using ANY
+[2025-11-17 11:04:07] Allowed -----> 165.59.206.42 on port 51098 using TCP
+[2025-11-17 11:04:07] Allowed -----> 24.229.22.44 on port 34406 using HTTP
+[2025-11-17 11:04:07] Blocked (auto-blacklist) -----> 75.235.209.174 on port 0 using ANY
+[2025-11-17 11:04:08] Allowed -----> 172.30.75.73 on port 3809 using TCP
+[2025-11-17 11:04:08] Allowed -----> 10.18.43.33 on port 20077 using UDP
+[2025-11-17 11:04:08] Allowed -----> 10.85.224.214 on port 32131 using TCP
+[2025-11-17 11:04:08] Allowed -----> 192.168.191.5 on port 17905 using TCP
+[2025-11-17 11:04:08] Blocked (auto-blacklist) -----> 192.168.34.229 on port 0 using ANY
+[2025-11-17 11:04:08] Allowed -----> 172.23.140.36 on port 16477 using TCP
+[2025-11-17 11:04:08] Allowed -----> 192.168.63.163 on port 12548 using TCP
+[2025-11-17 11:04:08] Blocked (auto-blacklist) -----> 192.168.87.91 on port 0 using ANY
+[2025-11-17 11:04:08] Allowed -----> 192.168.75.54 on port 56452 using TCP
+[2025-11-17 11:04:09] Allowed -----> 10.252.125.172 on port 25104 using TCP
+[2025-11-17 11:04:09] Allowed -----> 192.168.240.223 on port 37135 using TCP
+[2025-11-17 11:04:09] Allowed -----> 10.64.144.183 on port 55945 using HTTP
+[2025-11-17 11:04:09] Allowed -----> 192.168.143.168 on port 53835 using ICMP
+[2025-11-17 11:04:09] Allowed -----> 60.35.132.164 on port 42284 using HTTP
+[2025-11-17 11:04:09] Allowed -----> 172.25.110.212 on port 23833 using TCP
+[2025-11-17 11:04:09] Allowed -----> 172.24.107.178 on port 21451 using TCP
+[2025-11-17 11:04:09] Blocked (auto-blacklist) -----> 192.168.57.64 on port 0 using ANY
+[2025-11-17 11:04:09] Allowed -----> 10.195.45.4 on port 14744 using UDP
+[2025-11-17 11:04:09] Allowed -----> 172.22.217.177 on port 50629 using HTTP
+[2025-11-17 11:04:10] Allowed -----> 172.27.51.52 on port 4304 using UDP
+[2025-11-17 11:04:10] Allowed -----> 157.204.119.147 on port 43878 using ICMP
+[2025-11-17 11:04:10] Allowed -----> 192.168.126.229 on port 30093 using TCP
+[2025-11-17 11:04:10] Allowed -----> 201.65.122.100 on port 32478 using TCP
+[2025-11-17 11:04:10] Blocked (auto-blacklist) -----> 172.17.184.188 on port 0 using ANY
+[2025-11-17 11:04:10] Allowed -----> 47.69.1.51 on port 43989 using HTTP
+[2025-11-17 11:04:10] Allowed -----> 192.168.2.76 on port 21651 using TCP
+[2025-11-17 11:04:10] Allowed -----> 178.74.197.202 on port 37280 using TCP
+[2025-11-17 11:04:11] Allowed -----> 125.220.209.23 on port 7122 using TCP
+[2025-11-17 11:04:11] Blocked (auto-blacklist) -----> 10.187.206.140 on port 0 using ANY
+[2025-11-17 11:04:11] Allowed -----> 12.58.233.182 on port 63899 using HTTP
+[2025-11-17 11:04:11] Allowed -----> 192.168.3.112 on port 57142 using UDP
+[2025-11-17 11:04:11] Blocked (auto-blacklist) -----> 168.129.136.52 on port 0 using ANY
+[2025-11-17 11:04:11] Allowed -----> 10.108.196.65 on port 44646 using UDP
+[2025-11-17 11:04:11] Allowed -----> 172.19.139.194 on port 64731 using TCP
+[2025-11-17 11:04:11] Allowed -----> 192.168.221.238 on port 43251 using TCP
+[2025-11-17 11:04:11] Allowed -----> 172.17.181.172 on port 42810 using TCP
+[2025-11-17 11:04:11] Allowed -----> 172.30.142.225 on port 60480 using UDP
+[2025-11-17 11:04:12] Allowed -----> 10.29.78.155 on port 11718 using TCP
+[2025-11-17 11:04:12] Allowed -----> 10.8.236.26 on port 8036 using TCP
+[2025-11-17 11:04:12] Blocked (auto-blacklist) -----> 10.180.116.121 on port 0 using ANY
+[2025-11-17 11:04:12] Allowed -----> 172.29.170.92 on port 21917 using TCP
+[2025-11-17 11:04:12] Allowed -----> 172.17.131.186 on port 62479 using TCP
+[2025-11-17 11:04:12] Blocked (auto-blacklist) -----> 10.229.230.129 on port 0 using ANY
+[2025-11-17 11:04:12] Allowed -----> 192.168.49.80 on port 30005 using UDP
+[2025-11-17 11:04:12] Allowed -----> 172.27.2.23 on port 1800 using HTTP
+[2025-11-17 11:04:12] Allowed -----> 193.113.73.95 on port 29846 using UDP
+[2025-11-17 11:04:12] Allowed -----> 10.30.229.213 on port 20763 using HTTP
+[2025-11-17 11:04:13] Allowed -----> 19.240.73.194 on port 61432 using TCP
+[2025-11-17 11:04:13] Allowed -----> 10.14.253.165 on port 533 using HTTP
+[2025-11-17 11:04:13] Allowed -----> 204.133.3.82 on port 59162 using TCP
+[2025-11-17 11:04:13] Allowed -----> 172.25.120.203 on port 23340 using TCP
+[2025-11-17 11:04:13] Allowed -----> 209.126.132.116 on port 53336 using TCP
+[2025-11-17 11:04:13] Allowed -----> 10.141.231.25 on port 34190 using HTTP
+[2025-11-17 11:04:13] Allowed -----> 192.168.24.65 on port 23239 using HTTP
+[2025-11-17 11:04:13] Blocked (auto-blacklist) -----> 192.168.77.208 on port 0 using ANY
+[2025-11-17 11:04:13] Allowed -----> 20.8.130.160 on port 46203 using TCP
+[2025-11-17 11:04:14] Allowed -----> 172.31.16.222 on port 3213 using TCP
+[2025-11-17 11:04:14] Allowed -----> 192.168.185.25 on port 59083 using TCP
+[2025-11-17 11:04:14] Allowed -----> 10.90.216.70 on port 22229 using TCP
+[2025-11-17 11:04:14] Allowed -----> 172.26.128.84 on port 48276 using TCP
+[2025-11-17 11:04:14] Allowed -----> 94.243.169.162 on port 5557 using UDP
+[2025-11-17 11:04:14] Allowed -----> 192.168.217.106 on port 49866 using TCP
+[2025-11-17 11:04:14] Allowed -----> 22.51.229.110 on port 54955 using TCP
+[2025-11-17 11:04:14] Blocked (auto-blacklist) -----> 145.39.247.53 on port 0 using ANY
+[2025-11-17 11:04:14] Allowed -----> 10.40.234.209 on port 9527 using TCP
+[2025-11-17 11:04:15] Allowed -----> 172.18.19.245 on port 26488 using ICMP
+[2025-11-17 11:04:15] Allowed -----> 192.168.89.124 on port 59428 using TCP
+[2025-11-17 11:04:15] Allowed -----> 188.6.15.89 on port 11288 using TCP
+[2025-11-17 11:04:15] Blocked (auto-blacklist) -----> 202.4.92.247 on port 0 using ANY
+[2025-11-17 11:04:15] Allowed -----> 172.20.183.127 on port 32166 using HTTP
+[2025-11-17 11:04:15] Blocked (auto-blacklist) -----> 51.195.128.149 on port 0 using ANY
+[2025-11-17 11:04:15] Allowed -----> 10.158.166.102 on port 54605 using TCP
+[2025-11-17 11:04:15] Allowed -----> 10.115.34.216 on port 46197 using TCP
+[2025-11-17 11:04:15] Blocked (auto-blacklist) -----> 165.82.98.127 on port 0 using ANY
+[2025-11-17 11:04:15] Allowed -----> 172.29.151.176 on port 13172 using TCP
+[2025-11-17 11:04:15] Allowed -----> 35.105.84.170 on port 14811 using TCP
+[2025-11-17 11:04:15] Blocked (auto-blacklist) -----> 47.116.74.92 on port 0 using ANY
+[2025-11-17 11:04:16] Allowed -----> 172.18.51.67 on port 30203 using UDP
+[2025-11-17 11:04:16] Allowed -----> 10.44.120.122 on port 49947 using TCP
+[2025-11-17 11:04:16] Blocked (auto-blacklist) -----> 192.168.57.222 on port 0 using ANY
+[2025-11-17 11:04:16] Allowed -----> 10.249.132.229 on port 57725 using UDP
+[2025-11-17 11:04:16] Blocked (auto-blacklist) -----> 172.29.213.42 on port 0 using ANY
+[2025-11-17 11:04:16] Allowed -----> 172.31.119.69 on port 40586 using TCP
+[2025-11-17 11:04:16] Allowed -----> 172.23.77.169 on port 46520 using TCP
+[2025-11-17 11:04:16] Allowed -----> 89.227.145.109 on port 37857 using TCP
+[2025-11-17 11:04:16] Allowed -----> 192.168.59.145 on port 42927 using TCP
+[2025-11-17 11:04:16] Blocked (auto-blacklist) -----> 10.147.219.215 on port 0 using ANY
+[2025-11-17 11:04:17] Allowed -----> 180.95.230.232 on port 15807 using UDP
+[2025-11-17 11:04:17] Allowed -----> 192.168.153.109 on port 19174 using TCP
+[2025-11-17 11:04:17] Allowed -----> 10.223.22.74 on port 26364 using UDP
+[2025-11-17 11:04:17] Allowed -----> 192.168.64.70 on port 30339 using UDP
+[2025-11-17 11:04:17] Allowed -----> 172.24.190.145 on port 40802 using TCP
+[2025-11-17 11:04:17] Allowed -----> 172.27.35.1 on port 43631 using HTTP
+[2025-11-17 11:05:35] Allowed -----> 10.0.0.1 on port 80 using TCP
+[2025-11-17 11:05:35] Allowed -----> 10.0.0.1 on port 80 using TCP
+[2025-11-17 11:05:35] Allowed -----> 10.0.0.2 on port 22 using TCP
+[2025-11-17 11:05:35] Allowed -----> 10.0.0.2 on port 22 using TCP
+[2025-11-17 11:05:35] Allowed -----> 10.0.0.3 on port 80 using TCP
+[2025-11-17 11:05:35] Allowed -----> 10.0.0.3 on port 80 using TCP
+[2025-11-17 11:05:35] [31mBlocked[0m -----> 10.0.0.8 on port 80 using TCP
+[2025-11-17 11:05:35] [31mBlocked[0m -----> 10.0.0.8 on port 80 using TCP
+[2025-11-17 11:05:35] [31mBlocked[0m -----> 10.0.0.9 on port 80 using TCP
+[2025-11-17 11:05:35] [31mBlocked[0m -----> 10.0.0.9 on port 80 using TCP
+[2025-11-17 11:05:35] [31mBlocked[0m -----> 10.0.0.10 on port 8080 using TCP
+[2025-11-17 11:05:35] [31mBlocked[0m -----> 10.0.0.10 on port 8080 using TCP
+[2025-11-17 11:05:35] Allowed -----> 10.0.0.11 on port 443 using TCP
+[2025-11-17 11:05:35] Allowed -----> 10.0.0.11 on port 443 using TCP
+[2025-11-17 11:05:35] Allowed -----> 10.0.0.10 on port 53 using UDP
+[2025-11-17 11:05:35] Allowed -----> 10.0.0.10 on port 53 using UDP
+[2025-11-17 11:05:35] [31mBlocked[0m -----> 10.0.0.13 on port 80 using TCP
+[2025-11-17 11:05:35] [31mBlocked[0m -----> 10.0.0.13 on port 80 using TCP
+[2025-11-17 11:05:35] [31mBlocked[0m -----> 10.0.0.5 on port 8080 using TCP
+[2025-11-17 11:05:35] [31mBlocked[0m -----> 10.0.0.5 on port 8080 using TCP
+[2025-11-17 11:05:38] Allowed -----> 125.102.21.34 on port 32073 using UDP
+[2025-11-17 11:05:38] Allowed -----> 172.21.146.83 on port 50943 using TCP
+[2025-11-17 11:05:38] Allowed -----> 65.73.135.6 on port 26959 using TCP
+[2025-11-17 11:05:38] Allowed -----> 172.24.111.70 on port 7498 using HTTP
+[2025-11-17 11:05:38] Allowed -----> 71.72.134.220 on port 49658 using UDP
+[2025-11-17 11:05:39] Allowed -----> 172.25.185.138 on port 19765 using TCP
+[2025-11-17 11:05:39] Blocked (auto-blacklist) -----> 192.168.236.9 on port 0 using ANY
+[2025-11-17 11:06:50] Allowed -----> 10.160.103.86 on port 6049 using TCP
+[2025-11-17 11:06:50] Allowed -----> 86.191.110.92 on port 21813 using TCP
+[2025-11-17 11:06:50] Blocked (auto-blacklist) -----> 10.122.215.35 on port 0 using ANY
+[2025-11-17 11:06:50] Allowed -----> 10.95.125.136 on port 1126 using TCP
+[2025-11-17 11:06:50] Allowed -----> 148.78.42.107 on port 63281 using UDP
+[2025-11-17 14:03:48] Allowed -----> 192.168.238.42 on port 54735 using TCP
+[2025-11-17 14:03:48] Blocked (auto-blacklist) -----> 10.160.155.161 on port 0 using ANY
+[2025-11-17 14:03:48] Allowed -----> 192.168.56.80 on port 32301 using HTTP
+[2025-11-17 14:03:48] Allowed -----> 192.168.109.44 on port 4914 using TCP
+[2025-11-17 14:03:49] Allowed -----> 10.252.154.213 on port 44372 using TCP
+[2025-11-17 14:51:00] Allowed -----> 10.0.0.1 on port 80 using TCP
+[2025-11-17 14:51:00] Allowed -----> 10.0.0.1 on port 80 using TCP
+[2025-11-17 14:51:00] Allowed -----> 10.0.0.2 on port 22 using TCP
+[2025-11-17 14:51:00] Allowed -----> 10.0.0.2 on port 22 using TCP
+[2025-11-17 14:51:00] Allowed -----> 10.0.0.3 on port 80 using TCP
+[2025-11-17 14:51:00] Allowed -----> 10.0.0.3 on port 80 using TCP
+[2025-11-17 14:51:00] [31mBlocked[0m -----> 10.0.0.8 on port 80 using TCP
+[2025-11-17 14:51:00] [31mBlocked[0m -----> 10.0.0.8 on port 80 using TCP
+[2025-11-17 14:51:01] [31mBlocked[0m -----> 10.0.0.9 on port 80 using TCP
+[2025-11-17 14:51:01] [31mBlocked[0m -----> 10.0.0.9 on port 80 using TCP
+[2025-11-17 14:51:01] [31mBlocked[0m -----> 10.0.0.10 on port 8080 using TCP
+[2025-11-17 14:51:01] [31mBlocked[0m -----> 10.0.0.10 on port 8080 using TCP
+[2025-11-17 14:51:01] Allowed -----> 10.0.0.11 on port 443 using TCP
+[2025-11-17 14:51:01] Allowed -----> 10.0.0.11 on port 443 using TCP
+[2025-11-17 14:51:01] Allowed -----> 10.0.0.10 on port 53 using UDP
+[2025-11-17 14:51:01] Allowed -----> 10.0.0.10 on port 53 using UDP
+[2025-11-17 14:51:01] [31mBlocked[0m -----> 10.0.0.13 on port 80 using TCP
+[2025-11-17 14:51:01] [31mBlocked[0m -----> 10.0.0.13 on port 80 using TCP
+[2025-11-17 14:51:01] [31mBlocked[0m -----> 10.0.0.5 on port 8080 using TCP
+[2025-11-17 14:51:01] [31mBlocked[0m -----> 10.0.0.5 on port 8080 using TCP
+[2025-11-17 14:51:17] Allowed -----> 10.97.203.142 on port 35371 using TCP
+[2025-11-17 14:51:17] Blocked (auto-blacklist) -----> 10.144.24.27 on port 0 using ANY
+[2025-11-17 14:51:17] Allowed -----> 10.207.71.41 on port 10198 using UDP
+[2025-11-17 14:51:17] Allowed -----> 172.22.177.93 on port 5186 using TCP
+[2025-11-17 14:51:17] Allowed -----> 10.39.251.17 on port 20692 using UDP
+[2025-11-17 14:51:17] Allowed -----> 192.168.234.81 on port 4362 using TCP
+[2025-11-17 14:51:18] Allowed -----> 80.22.181.221 on port 5369 using TCP
+[2025-11-17 14:51:18] Allowed -----> 10.56.123.226 on port 20885 using TCP
+[2025-11-17 14:51:18] Blocked (auto-blacklist) -----> 10.218.94.74 on port 0 using ANY
+[2025-11-17 14:51:18] Allowed -----> 10.146.66.111 on port 37113 using UDP
+[2025-11-17 14:51:18] Allowed -----> 192.168.218.123 on port 30286 using TCP
